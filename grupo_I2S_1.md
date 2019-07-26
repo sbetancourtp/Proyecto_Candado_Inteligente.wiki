@@ -1,6 +1,7 @@
 
 ## IMPLEMENTACIÓN I2S
 
+
 ###FUNCIONAMIENTO
 
 Para realizar la parte de audio del proyecto principal, se nos dio la función de elaborar un módulo de audio basado en I2S el cual se muestra en la siguiente imagen.
@@ -28,3 +29,9 @@ La mayoría de estos pines sirven para hacer el seteo correcto de la señal, fil
 * LRCLK(WS): Señal encargada de discriminar entre los dos canales de la salida estereo.
 * SERIAL DATA(SD): Canal por el cual el periférico recibe los datos de transmisión.
 * BCLK: Reloj con la frecuencia de transmisión de los datos seriales.
+
+### DIAGRAMA DE FLUJO
+El diagrama de flujo para nuestro protocolo se muestra a continuación.
+
+![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/diagrama_flujo.png)
+
