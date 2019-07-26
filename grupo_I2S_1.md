@@ -12,7 +12,7 @@ Cuando le es dada la orden de funcionar, a traves de la entrada *INIT*, el módu
 
 ### CAJA FUNCIONAL
 
-Las conexiones internas del diagrama se muestran en la siguiente figura.
+Las conexiones internas del diagrama se muestran en la siguiente figura. Como se puede observar, al módulo le entra una señal de reloj, una entrada de datos en paralelo (DIN), una señal de INIT que da inicio al funcionamiento y un RESET. Posteriormente esta entrada de datos en paralelo pasa por un bus serial y llega al perifèrico por el PIN SERIAL DATA (SD), simultaneamente se genera una señal BUSY en la salida que indica si el bus està transmitiendo datos, ademàs la señal de reloj de la salida es distinta a la de la entrada, ya que pasa por el divisor de frecuencia del mòdulo.
 
 ![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/module_inside.png)
 
