@@ -22,3 +22,9 @@ El circuito integrado tiene 20 pines, como se muestra en la figura, los cuales t
 ![](https://i.stack.imgur.com/IGJ0X.jpg)
 
 ![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/tabla_pcm.png)
+
+La mayoría de estos pines sirven para hacer el seteo correcto de la señal, filtrados, etc. Pero aparte de estos pines extras, los principales son los siguientes.
+
+* LRCLK(WS): Señal encargada de discriminar entre los dos canales de la salida estereo.
+* SERIAL DATA(SD): Canal por el cual el periférico recibe los datos de transmisión.
+* BCLK: Reloj con la frecuencia de transmisión de los datos seriales.
