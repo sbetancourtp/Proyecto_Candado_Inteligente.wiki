@@ -21,6 +21,8 @@ El diagrama de flujo para nuestro protocolo se muestra a continuación.
 
 ![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/diagrama_flujoo.png)
 
+El hardware para cada uno de los submódulos con los que funciona el diagrama se encuentra en el repositorio del proyecto.
+
 ### PERIFÉRICO
 
 El periférico a utilizar es el *PCM5102*, mostrado en la suguiente figura.
