@@ -33,5 +33,5 @@ La mayoría de estos pines sirven para hacer el seteo correcto de la señal, fil
 ### DIAGRAMA DE FLUJO
 El diagrama de flujo para nuestro protocolo se muestra a continuación.
 
-![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/diagrama_flujo.png)
+![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/diagrama_flujoo.png)
 
