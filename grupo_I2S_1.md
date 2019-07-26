@@ -35,3 +35,4 @@ El diagrama de flujo para nuestro protocolo se muestra a continuación.
 
 ![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/diagrama_flujo.png)
 
+<img src="https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/diagrama_flujo.png" width = "600" >
