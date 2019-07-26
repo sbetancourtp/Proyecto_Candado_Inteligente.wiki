@@ -14,3 +14,9 @@ Cuando le es dada la orden de funcionar, a traves de la entrada *INIT*, el módu
 El periférico a utilizar es el *PCM5102*, mostrado en la suguiente figura.
 
  ![](https://ae01.alicdn.com/kf/HTB1kw6mrH9YBuNjy0Fgq6AxcXXaS/For-Raspberry-Pi-pHAT-Sound-Card-I2S-IIC-Interface-Module-PCM5102-Module-Audio-Board-With-Stereo.jpg_640x640.jpg)
+
+Este dispositivo integrado incluye un conversor digital/análogo estereo y circuitería adicional de soporte para generar la mayor confiabilidad posible de transmisión.
+
+El circuito integrado tiene 20 pines, como se muestra en la figura, que al hacer las conexiones internas se ven reducidos a 11 pines.
+
+![](https://i.stack.imgur.com/IGJ0X.jpg)
