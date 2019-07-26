@@ -10,6 +10,17 @@ Para realizar la parte de audio del proyecto principal, se nos dio la función d
 
 Cuando le es dada la orden de funcionar, a traves de la entrada *INIT*, el módulo debe estar en capacidad de hacer un envío síncrono de datos desde la salida de datos seriales *SD*, de tal forma que esta transmisión genere un sonido correspondiente. A su vez genera una señal *BUSY*, para indicar que está ocupado.                                                                                      
 
+### CAJA FUNCIONAL
+
+Las conexiones internas del diagrama se muestran en la siguiente figura.
+
+![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/module_inside.png)
+
+### DIAGRAMA DE FLUJO
+El diagrama de flujo para nuestro protocolo se muestra a continuación.
+
+![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/diagrama_flujoo.png)
+
 ### PERIFÉRICO
 
 El periférico a utilizar es el *PCM5102*, mostrado en la suguiente figura.
@@ -29,9 +40,4 @@ La mayoría de estos pines sirven para hacer el seteo correcto de la señal, fil
 * LRCLK(WS): Señal encargada de discriminar entre los dos canales de la salida estereo.
 * SERIAL DATA(SD): Canal por el cual el periférico recibe los datos de transmisión.
 * BCLK: Reloj con la frecuencia de transmisión de los datos seriales.
-
-### DIAGRAMA DE FLUJO
-El diagrama de flujo para nuestro protocolo se muestra a continuación.
-
-![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/diagrama_flujoo.png)
 
