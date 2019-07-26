@@ -17,7 +17,7 @@ El periférico a utilizar es el *PCM5102*, mostrado en la suguiente figura.
 
 Este dispositivo integrado incluye un conversor digital/análogo estereo y circuitería adicional de soporte para generar la mayor confiabilidad posible de transmisión.
 
-El circuito integrado tiene 20 pines, como se muestra en la figura, los cuales tienen sus respactivas funciones mostradas en la tabla. que al hacer las conexiones internas se ven reducidos a 11 pines.
+El circuito integrado tiene 20 pines, como se muestra en la figura, los cuales tienen sus respactivas funciones mostradas en la tabla. Al hacer las conexiones internas se ven reducidos a 11 pines.
 
 ![](https://i.stack.imgur.com/IGJ0X.jpg)
 
