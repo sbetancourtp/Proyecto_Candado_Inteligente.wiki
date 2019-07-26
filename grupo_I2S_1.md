@@ -2,7 +2,7 @@
 ## IMPLEMENTACIÓN I2S
 
 
-###FUNCIONAMIENTO
+### FUNCIONAMIENTO
 
 Para realizar la parte de audio del proyecto principal, se nos dio la función de elaborar un módulo de audio basado en I2S el cual se muestra en la siguiente imagen.
 
@@ -23,6 +23,10 @@ El diagrama de flujo para nuestro protocolo se muestra a continuación.
 
 El hardware para cada uno de los submódulos con los que funciona el diagrama se encuentra en el repositorio del proyecto.
 
+### Maquina de estados
+Para nuestro proyecto usamos el siguiente digrama de estados 
+![](https://github.com/sbetancourtp/Proyecto_Candado_Inteligente/blob/master/grupo_I2S_1/imagenes_digital/estados_bueno.png)
+
 ### PERIFÉRICO
 
 El periférico a utilizar es el *PCM5102*, mostrado en la suguiente figura.
@@ -40,6 +44,6 @@ El circuito integrado tiene 20 pines, como se muestra en la figura, los cuales t
 La mayoría de estos pines sirven para hacer el seteo correcto de la señal, filtrados, etc. Pero aparte de estos pines extras, los principales son los siguientes.
 
 * LRCLK(WS): Señal encargada de discriminar entre los dos canales de la salida estereo.
-* SERIAL DATA(SD): Canal por el cual el periférico recibe los datos de transmisión.
+* SERIAL DATA(SD):  Canal por el cual el periférico recibe los datos de transmisión.
 * BCLK: Reloj con la frecuencia de transmisión de los datos seriales.
 
